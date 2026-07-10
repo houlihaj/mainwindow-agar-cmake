@@ -57,6 +57,7 @@ int main(int argc, char *argv)
     }
 
     AG_LabelNew(win, 0, "Hello, world!");
+    AG_WindowSetGeometry(win, -1, -1, 320, 240);  // comment line to allow libAgar to choose optimal window geometry
     AG_WindowShow(win);
     AG_EventLoop();
 
